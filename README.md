@@ -9,7 +9,7 @@ ______________________________________________________________________
 [![PyPI version](https://badge.fury.io/py/anyrun-sdk.svg)](https://badge.fury.io/py/anyrun-sdk)
 [![Downloads](https://pepy.tech/badge/anyrun-sdk)](https://pepy.tech/project/anyrun-sdk)
 
-# ANY.RUN SDK
+# ANY.RUN SDK (TEST)
 This is the official Python client library for [ANY.RUN](https://app.any.run/?utm_source=sdk_projects&utm_medium=integration&utm_campaign=appanyrun), supporting the cybersecurity solutions like the Interactive Sandbox, TI Lookup, and TI Feeds.  
 With this library you can interact with the ANY.RUN REST API and automate your workflow quickly and efficiently. 
 
